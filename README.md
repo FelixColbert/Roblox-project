@@ -13,7 +13,7 @@
 **A comprehensive starting point for Roblox projects. Implements Rojo, Darklua, Wally, and more.**
 
 <!--- FIXME: Update crate, repo and CI workflow names here! Remove any that are not relevant --->
-[![Build status](https://github.com/grilme99/roblox-project-template/workflows/CI/badge.svg)](https://github.com/grilme99/roblox-project-template/actions)
+[![Build status](https://github.com/FelixColbert/Roblox-project/workflows/CI/badge.svg)](https://github.com/FelixColbert/Roblox-project/actions)
 
 </div>
 
